@@ -63,6 +63,29 @@ Chorus: CC 93.
 [Korg Volca FM2](https://cdn.korg.com/us/support/download/files/38bf877e063858210403554ec502efac.pdf?response-content-disposition=inline%3Bfilename%2A%3DUTF-8%27%27volca-fm2_MIDI_Chart_E.pdf&response-content-type=application%2Fpdf%3B)
 
 ## Bass
+Slide Time: CC 5.
+
+Expression: CC 11.
+
+Octave: CC 40.
+
+LFO Rate: CC 41.
+
+LFO Intensity: CC 42.
+
+VCO Pitch 1: CC 43.
+
+VCO Pitch 2: CC 44.
+
+VCO Pitch 3: CC 45.
+
+EG Attack: CC 46.
+
+EG Decay/Release: CC 47.
+
+Cutoff EG Intensity: CC 48.
+
+Gate Time: CC 49.
 
 ## Sample
 
