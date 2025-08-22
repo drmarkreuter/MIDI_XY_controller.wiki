@@ -22,60 +22,55 @@ Delay time | 52 | 0-127 | 0-based.
 Delay feedback | 53 | 0-127 | 0-based.
 
 ## FM2
-Transpose: CC 40.
 
-Velocity: CC 41.
-
-Modulator attack: CC 42.
-
-Modulator decay: CC 43.
-
-Carrier attack: CC 44.
-
-Carrier decay: CC 45.
-
-LFO rate: CC 46.
-
-LFO pitch depth: CC 47.
-
-Algorithm: CC 48.
-
-Arpeggiator type: CC 48.
-
-Arpeggiator div CC 50.
- 
-Reverb: CC 91. 
-
-Chorus: CC 93.
+Parameter | CC |
+|---|---|
+Transpose | 40
+Velocity | 41
+Modulator attack | 42
+Modulator decay | 43
+Carrier attack | 44
+Carrier decay | 45
+LFO rate | 46
+LFO pitch depth | 47
+Algorithm | 48
+Arpeggiator type | 48
+Arpeggiator div | 50
+Reverb | 91
+Chorus | 93
 
 [Korg Volca FM2](https://cdn.korg.com/us/support/download/files/38bf877e063858210403554ec502efac.pdf?response-content-disposition=inline%3Bfilename%2A%3DUTF-8%27%27volca-fm2_MIDI_Chart_E.pdf&response-content-type=application%2Fpdf%3B)
 
 ## Bass
-Slide Time: CC 5.
-
-Expression: CC 11.
-
-Octave: CC 40.
-
-LFO Rate: CC 41.
-
-LFO Intensity: CC 42.
-
-VCO Pitch 1: CC 43.
-
-VCO Pitch 2: CC 44.
-
-VCO Pitch 3: CC 45.
-
-EG Attack: CC 46.
-
-EG Decay/Release: CC 47.
-
-Cutoff EG Intensity: CC 48.
-
-Gate Time: CC 49.
+Parameter | CC |
+|---|---|
+Slide Time | 5
+Expression | 11 
+Octave | 40 
+LFO Rate | 41 
+LFO Intensity | 42 
+VCO Pitch 1 | 43 
+VCO Pitch 2 | 44 
+VCO Pitch 3 | 45 
+EG Attack | 46 
+EG Decay/Release | 47 
+Cutoff EG Intensity | 48 
+Gate Time | 49 
 
 ## Sample
+Parameter | CC |
+|---|---|
+LEVEL | 7
+PAN | 10
+SAMPLE START POINT | 40
+SAMPLE LENGTH | 41
+HI CUT | 42
+SPEED | 43
+PITCH EG INT | 44
+PITCH EG ATTACK | 45
+PITCH EG DECAY | 46
+AMP EG ATTACK | 47
+AMP EG DECAY | 48
 
 ## Kick
 
