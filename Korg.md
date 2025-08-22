@@ -129,3 +129,11 @@ KORG | NTS-1 | Arpeggiator | Length |   | 119 |   | 0 | 127 |   |   |   | �
 
 
 [Korg NTS1](https://midi.guide/d/korg/nts-1/)
+
+## Wavestation
+Parameter | CC |
+---|--- |
+Mod Wheel | 01 |
+Joystick X | 16 |
+Joystick Y | 17 |
+
